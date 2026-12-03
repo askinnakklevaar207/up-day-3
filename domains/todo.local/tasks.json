@@ -1,0 +1,16 @@
+[
+    {
+        "id": 1,
+        "title": "Задача",
+        "done": true,
+        "priority": "important",
+        "created": "03.12.2026 10:02"
+    },
+    {
+        "id": 2,
+        "title": "Задача 2",
+        "done": false,
+        "priority": "normal",
+        "created": "03.12.2026 10:02"
+    }
+]
